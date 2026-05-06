@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwindd</title>
+    <link
+      rel="shortcut icon"
+      href="https://i.pinimg.com/736x/58/60/b0/5860b08cb8aab4c09a092ef42f63f33f.jpg"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Federant&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+
+    .font-saya{
+     font-family: "Outfit", sans-serif;
+    }
+    .text-no1{
+        color: #C0E1D2;
+    }
+    .text-no2{
+        color: #76D2DB;
+    }
+    </style>
+    <link
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+     rel="stylesheet"
+     />
+</head>
+<body>
+    <nav
+    class="sticy top-0 z-50 bg-red-700 backdrop-blur border-b border-white" aria-describedby="Outfit">
+    <div
+    class="max-w-7x1 mx-auto sm:px-6 lg:px-8">
+  <!--untuk menu laptop-->
+  <div
+  class="flex item-center justify-between h-16">
+  <a href="#" class="flex item-center text-white text-xl font-1 uppercase tracking wider font-medium ">
+    RAP
+  </a>
+  <button
+            id="hamburger"
+            class="md:hidden p-2 mt-1 rounded hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-orange-500"
+            aria-expanded="false"
+            aria-controls="main-menu"
+            aria-label="Toggle menu"
+          >
+            <svg
+              id="icon-open"
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+            <svg
+              id="icon-close"
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6 hidden"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+          <div id="main menu" class="hidden md:flex md:item-center md:gap-2">
+            <div class="flex flex-col md:flex-row md:item-center md:gap-2 text-right md:text-left">
+                <a 
+                href="#AboutMe" class="px-3 py-2 text-state-200
+                 hover:text-[#ffc400] uppercase font-no1 font-bold">About Me</a>
+
+                 <a 
+                href="#WhatIDo" class="px-3 py-2 text-state-200
+                 hover:text-[#ffc400] uppercase font-no1 font-bold">WIDO</a>
+                 
+                 <a 
+                href="#Portfolio" class="px-3 py-2 text-state-200
+                 hover:text-[#ffc400] uppercase font-no1 font-bold">Portfolio</a>
+                 
+                 <a 
+                href="#BlogMe" class="px-3 py-2 text-state-200
+                 hover:text-[#ffc400] uppercase font-no1 font-bold">BlogMe</a>
+
+                 <a 
+                 href="#portoan"
+                 class="px-3 py-2 text-slate-200 hover:text-[#ffd000] uppercase font-jay font-bold">Portofolio
+                </a>
+                <a 
+                 href="#BlogMe"
+                 class="px-3 py-2 text-slate-200 hover:text-[#ffd000] uppercase font-jay font-bold">MyBlog
+                </a>
+                <a 
+                 href="#skill"
+                 class="px-3 py-2 text-slate-200 hover:text-[#ffd000] uppercase font-jay font-bold">skill
+                </a>
+                <a 
+                 href="#kontak"
+                 class="px-3 py-2 text-slate-200 hover:text-[#ffd000] uppercase font-jay font-bold">ContactS
+                </a>
+                
+            </div>
+          </div>
+    </div>
+
+    <!-- menu untuk hp -->
+          <div
+            id="mobile-panel"
+            class="md:hidden hidden border-t border-slate-800 py-2"
+          >
+            <a
+              href="#AboutMe"
+              class="block px-3 py-2 text-slate-300 hover:text-[#ffffff]"
+              >A bout me</a
+            >
+            <a
+              href="#WhatIDo"
+              class="block px-3 py-2 text-slate-300 hover:text-[#F564A9]"
+              >What i do</a
+            >
+            <a
+              href="#Portfolio"
+              class="block px-3 py-2 text-slate-300 hover:text-[#F564A9]"
+              >Portfolio</a
+            >
+            <a
+              href="#BlogMe"
+              class="block px-3 py-2 text-slate-300 hover:text-[#F564A9]"
+              >My Blog</a
+            >
+            <a
+              href="#skill"
+              class="block px-3 py-2 text-slate-300 hover:text-[#F564A9]"
+              >Skill</a
+            >
+            <a
+              href="#kontak"
+              class="block bg-[#EF88AD] hover:bg-[#F564A9] rounded-xl px-4 py-2 font-bold text-slate-200 justify-center items-center"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+      AOS.init({
+        duration: reduceMotion ? 0 : 600,
+        once: true,
+      });
+
+      const btn = document.getElementById("hamburger");
+      const iconOpen = document.getElementById("icon-open");
+      const iconClose = document.getElementById("icon-close");
+      const menu = document.getElementById("main-menu");
+      const panel = document.getElementById("mobile-panel");
+
+      btn?.addEventListener("click", () => {
+        const expanded = btn.getAttribute("aria-expanded") === "true";
+        btn.setAttribute("aria-expanded", String(!expanded));
+        iconOpen.classList.toggle("hidden");
+        iconClose.classList.toggle("hidden");
+        panel.classList.toggle("hidden");
+      });
+
+      panel?.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          btn.setAttribute("aria-expanded", "false");
+          iconOpen.classList.remove("hidden");
+          iconClose.classList.add("hidden");
+          panel.classList.add("hidden");
+        });
+      });
+      
+    </script>
+    <section id="#AboutMe" class="bg-[#f5f5f5]">
+        <div class="max-w-7x1 mx-auto sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <div class="order-2 lg:order-2 border-[10px] sm:border-[15px] border-[#b70000]
+        rounded-2x1 shadow-2x1 overflow-higt">
+        <img src="https://cdn.wallpapersafari.com/99/92/pliAwx.jpg" class="w-full h-full object-cover" alt="">        
+        </div>
+        <div class="order-1 lg:order-1">
+            <h1 class="font-1 text-3x1 font-bold leading-tight text-red-700">
+                Hello, I'm <span class="text-black">Rapi</span>
+            </h1>
+            <h2 class="text-2x1 font-semibold text-red-700">Web/Mobile developer</h2>
+            <p class="mt-6 flex flex-wrap items-center gap-4 text-red-700">Selamat datang Di Website Emyu, GGMU!</p>
+            <div class="mt-6 flex flex-wrap items-center gap-4">
+                <a href="#" class="inline-flex text-2xl items-center justify-center rounded-2x1 bg-white hover:bg-white text-red-600 px-4 py-3">
+                    <i class="fa-regular fa-futbol"></i>
+                </a>
+                <a href="#" class="inline-flex text-2xl items-center justify-center rounded-2x1 bg-white hover:bg-white text-red-600 px-4 py-3">
+                    <i class="fa-regular fa-clock"></i>
+                </a>
+                <a href="#" class="inline-flex text-2xl items-center justify-center rounded-2x1 bg-white hover:bg-white text-red-600 px-4 py-3">
+                    <i class="fa-solid fa-shop"></i>
+                </a>
+
+               
+            </div>
+
+        </div>
+        </div>
+        </div>
+        
+        
+    </section>
+    <section  id="#WhatIDo" class="bg-red-700">
+        <div class="max-x-7x1 mx-auto px-4 md:px-8 py-20 border-t border-white">
+            <div class="text-center mb-12">
+                <h2 class="text-3x1 font-bold text-while underline underline-offset-8
+                 decoration-white decoration-3 uppercase tracking-widest">Man Utd</h2>
+    
+            </div>
+            <div class="max-w-2xl mx-auto grid grid-cols-2 gap-6">
+
+  <div class="rounded-xl bg-black shadow-2xl p-6">
+    <div class="flex items-center gap-3 mb-3">
+      <div class="w-10 h-10 grid rounded-full bg-white text-black place-items-center">
+        <i class="fa-solid fa-hourglass"></i>
+      </div>
+      <h3 class="text-white text-lg tracking-wider font-bold">
+        Web Manchester
+      </h3>
+    </div>
+    <p class="text-white">alo! where ya at boyz posisi?</p>
+  </div>
+
+  <div class="rounded-xl bg-white shadow-2xl p-6">
+    <div class="flex items-center gap-3 mb-3">
+      <div class="w-10 h-10 grid rounded-full bg-red-700 text-white place-items-center">
+       <i class="fa-solid fa-info"></i>
+      </div>
+      <h3 class="text-red-700 text-lg tracking-wider font-bold">
+        Web Manchester
+      </h3>
+    </div>
+    <p class="text-red-700">alo! where ya at boyz posisi?</p>
+  </div>
+
+</div>
+
+       
+    </section>
+    <section id="WhatIDo" class="bg-black">
+  <div class="max-w-7xl mx-auto px-4 md:px-8 py-20 border-t border-gray-100">
+    
+    <!-- Bagian Judul -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-white underline underline-offset-8 decoration-red-700 decoration-4 uppercase tracking-widest">
+        Man Utd
+      </h2>
+    </div>
+
+    <!-- Container Kartu (Menggunakan Flexbox agar sejajar ke samping) -->
+    <div class="flex flex-wrap justify-center gap-8">
+      
+      <!-- Card 1 -->
+      <div class="rounded-xl bg-white shadow-2xl p-8 w-80 border border-gray-100">
+        <div class="flex flex-col items-center gap-4 mb-4">
+          <img 
+            src="https://lh4.googleusercontent.com/-i3MB8A0VVv4/TWiZ8xUQIHI/AAAAAAAAE0U/UFNOq4W0QJk/s1600/Manchester+United.png" 
+            alt="Manchester United Logo" 
+            class="w-32 h-auto"
+          >
+          <h3 class="text-red-700 text-xl tracking-wider font-bold text-center">
+            Web Manchester
+          </h3>
+        </div>
+        <p class="text-red-700 text-center">alo! where ya at boyz posisi?</p>
+      </div>
+
+    
+      <div class="rounded-xl bg-red-700 shadow-2xl p-8 w-80 border border-gray-100">
+        <div class="flex flex-col items-center gap-4 mb-4">
+          <img 
+            src="https://lh4.googleusercontent.com/-i3MB8A0VVv4/TWiZ8xUQIHI/AAAAAAAAE0U/UFNOq4W0QJk/s1600/Manchester+United.png" 
+            alt="Manchester United Logo" 
+            class="w-32 h-auto"
+          >
+          <h3 class="text-white text-xl tracking-wider font-bold text-center">
+            Web Manchester
+          </h3>
+        </div>
+        <p class="text-white text-center">alo! where ya at boyz posisi?</p>
+      </div>
+
+      <!-- Anda bisa menambah Card 3 di sini jika ingin memenuhi 3 lingkaran merah -->
+       <div class="rounded-xl bg-black shadow-2xl p-8 w-80 border border-gray-100">
+        <div class="flex flex-col items-center gap-4 mb-4">
+          <img 
+            src="https://lh4.googleusercontent.com/-i3MB8A0VVv4/TWiZ8xUQIHI/AAAAAAAAE0U/UFNOq4W0QJk/s1600/Manchester+United.png" 
+            alt="Manchester United Logo" 
+            class="w-32 h-auto"
+          >
+          <h3 class="text-white text-xl tracking-wider font-bold text-center">
+            Web Manchester
+          </h3>
+        </div>
+        <p class="text-white text-center">alo! where ya at boyz posisi?</p>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+<!-- contant me -->
+    <section id="kontak" class="bg-red-700 text-white py-12">
+  <div class="mx-auto px-4">
+    <!-- Judul -->
+    <div class="text-center mb-12">
+          <h2
+            class="text-3xl font-bold text-white underline underline-offset-8 decoration-black decoration-4 uppercase tracking-widest mb-5"
+          >
+            TICKETS
+          </h2>
+    <p class="text-center text-white mb-10">
+      DAPATKAN TIKET MU
+    </p>
+
+    <!-- Form -->
+    <div class="max-w-2xl mx-auto bg-black p-8 rounded-lg shadow-lg">
+      <form action="#" method="POST" class="space-y-6">
+        <!-- Name & Email sejajar -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="block text-sm text-left text-white font-semibold mb-2">MATCH</label>
+            <input type="text" id="name" name="name"
+              class="w-full px-4 py-2 rounded-md bg-white text-white border border-white focus:outline-none focus:ring-2 focus:ring-orange-500">
+          </div>
+          <div>
+            <label for="email" class="block text-sm text-left text-white font-semibold mb-2">STAND</label>
+            <input type="email" id="email" name="email"
+              class="w-full px-4 py-2 rounded-md bg-[#670D2F] text-white border border-white focus:outline-none focus:ring-2 focus:ring-orange-500">
+          </div>
+        </div>
+
+        <!-- Message -->
+        <div>
+          <label for="message" class="block text-sm text-left font-semibold mb-2">MESSAGE</label>
+          <textarea id="message" name="message" rows="5"
+            class="w-full px-4 py-2 rounded-md bg-[#670D2F] text-white border border-white focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+        </div>
+
+        <!-- Tombol -->
+        <div class="text-left">
+          <button type="submit"
+            class="bg-[#670D2F] hover:bg-[#A53860] text-white font-semibold px-6 py-2 rounded-md shadow-md">
+            Buy Tickets
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[#852146] text-white pt-10">
+  <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+    <!-- Info kontak -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">Contact Me</h3>
+      <p class="text-slate-100 mb-2">📍 Old Trafford, Stretford, Manchester M16 0RA, Inggris Raya </p>
+      <p class="text-slate-100 mb-2">📞 +441616767770</p>
+      <p class="text-slate-100 mb-2">✉️ ManUtd.id@gmail.com</p>
+      <div class="flex space-x-4 mt-5 w-[100px]">
+        <a href="https://www.instagram.com/queenazy_?igsh=aXZiaDgzZTQ3OTdn&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+        <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+        <a href=""><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">My Location</h3>
+      <iframe
+        src="https://maps.app.goo.gl/HU7fWRb75XrSudYi9"
+        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        class="rounded-lg shadow-lg">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class=" bg-[#3A0519] border-t border-[#3A0519] mt-10 py-4 text-center text-white">
+    @rapp
+  </div>
+</footer>
+
+ 
+</body>
+</html>
